@@ -1,1 +1,1 @@
-# HackerRank-in-a-String-algo
+# HackerRank-in-a-String-algo The program checks whether the word "hackerrank" appears as a subsequence (in order but not necessarily consecutive) within the given string. It moves through the input string, matching letters one by one, and returns “YES” if all letters of “hackerrank” appear in sequence, otherwise “NO”.
